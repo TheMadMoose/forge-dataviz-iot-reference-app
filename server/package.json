@@ -12,7 +12,7 @@
         "@azure/arm-iothub": "^4.0.0",
         "@azure/digital-twins-core": "^1.0.3",
         "@azure/event-hubs": "^5.3.1",
-        "@azure/identity": "^1.2.3",
+        "@azure/identity": "^4.13.1",
         "@azure/ms-rest-nodeauth": "^3.0.6",
         "aws-sdk": "^2.708.0",
         "azure-iothub": "^1.13.0",
@@ -21,7 +21,7 @@
         "cookie-session": "^1.4.0",
         "dotenv": "^8.2.0",
         "event-stream": "^4.0.1",
-        "express": "4.16.2",
+        "express": "4.22.0",
         "forge-apis": "^0.8.4",
         "mime": "^2.4.6",
         "node-rsa": "^1.1.1",
@@ -29,7 +29,7 @@
         "timestring": "^6.0.0",
         "tween-functions": "^1.2.0",
         "utf-8-validate": "^5.0.2",
-        "uuid": "^8.3.1",
+        "uuid": "^14.0.0",
         "forge-dataviz-iot-data-modules": "0.1.11"
     },
     "devDependencies": {}
